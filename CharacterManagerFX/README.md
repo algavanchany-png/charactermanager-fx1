@@ -1,4 +1,4 @@
-# Character Manager FX v0.7 — Kelompok [Kode Kelompok]
+# Character Manager FX v0.7 — Kelompok 01
 
 Migrasi Character Manager dari Swing (v0.6) ke JavaFX + FXML (v0.7).
 Mata Kuliah Java Visual (SIH-6406) · UNPRI Prodi Sistem Informasi.
@@ -6,16 +6,16 @@ Mata Kuliah Java Visual (SIH-6406) · UNPRI Prodi Sistem Informasi.
 ## Anggota dan Peran
 | Nama | NIM | Peran | Username GitHub | Branch |
 |------|-----|-------|-----------------|--------|
-| [Nama 1] | [NIM] | Model Manager      | [username] | feature/model |
-| [Nama 2] | [NIM] | View Manager       | [username] | feature/view |
-| [Nama 3] | [NIM] | Controller Manager | [username] | feature/controller |
+| [Alga Vancany Yunita Purba] | 253303621269 | Model Manager      | [algavancany] | feature/model |
+| [Arini Balqis] | 253303621263 | View Manager       | [arinibalqis] | feature/view |
+| [Mutiara Fitri Salbilla] | 253303621258 | View Manager       | [mutiarafitri] | feature/view |
 
 ## Teknologi
 Java 17 · JavaFX 21 · Maven · Scene Builder · VS Code
 
 ## Cara Menjalankan
-    git clone [url-repo]
-    cd [nama-repo]
+    git clone [https://github.com/algavanchany-png/charactermanager-fx1]
+    cd [character-manager-fx-1]
     mvn javafx:run
 
 ## Struktur Project
